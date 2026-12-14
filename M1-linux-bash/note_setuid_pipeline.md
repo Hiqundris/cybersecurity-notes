@@ -86,7 +86,7 @@ in futuro:
 
 `sha256sum /tmp/setuid > /percorso/indagine_hash.txt`
 
-È estremamente necessario salvare i metadati del file prima
+È consigliato salvare i metadati del file prima
 ancora di controllarne l'hash, in quanto questo aprirebbe il
 file e modificherebbe l'ultima data di accesso, macchiandone
 le prove.
